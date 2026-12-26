@@ -23361,6 +23361,35 @@ http://cdn.balelbrus.com/bigteisti6/TV100_TR/index.m3u8?token=U2VyZ2lvNTV8fE5qVX
 
 
 
+
+
+
+
+
+#EXTINF:-1 tvg-id="Диалоги о рыбалке HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/1b753ebc647f3b96f1be8ce5e852.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Диалоги о рыбалке HD
+http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикая охота HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/10bab22b2edd3694c29bb5f737437a1e.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая охота HD
+http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикая рыбалка HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/b623447fa96f2e4239cb4ba5c977ffc3.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая рыбалка HD
+http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикий" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/4076843ca7f6f40484fa4a015793616c.png?d=1785691848" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикий
+http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video.m3u8?token=z68cdxrqxk
+#EXTINF:0  tvg-id="vf-oxota"  tvg-name="VF Охота" tvg-logo="https://iptvcinema.ru/channels/vf-oxota.png",VF Охота
+#EXTGRP:🎣 Охота Рыбалка
+:0  tvg-id="no_epg"  tvg-name="VF Рыбалка" tvg-logo="https://iptvcinema.ru/channels/vf-rybalka.png",VF Рыбалка
+#EXTGRP:🎣 Охота Рыбалка
+http://cdn.iptvcinema.ru/lb0/vf_rybalka/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="OASISFISHING"  tvg-name="Oasis Рыбалка HD" tvg-logo="https://iptvcinema.ru/channels/oasis_rybalka.png",Oasis Рыбалка HD
+#EXTGRP:🎣 Охота Рыбалка
+http://cdn.iptvcinema.ru/lb0/oasis_rybalka_hd/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+
+
+
+
+
+
+
+
 #EXTINF:-1 group-title="Rutube",Rutube TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=Bu2zCQ7godzEDhf7Aqq1xw&e=2085138914&scheme=https
@@ -24943,9 +24972,3 @@ https://venera.movify.tv/PingvinRu/tracks-v1a1/mono.ts.m3u8
 https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png" group-title="🔴 Кинозалы 🔴" ,Baby Time
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
-
-
-
-
-
-
